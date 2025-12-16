@@ -1,0 +1,58 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color: #0f172a;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-top: 24px;
+}
+
+.field {
+  margin-bottom: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+label {
+  width: 80px;
+  font-weight: 600;
+}
+
+select,
+input,
+button {
+  padding: 8px;
+}
+
+.slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.available {
+  background: #d4ffd4;
+}
+
+.unavailable {
+  background: #e2e8f0;
+}
+
+.message {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
